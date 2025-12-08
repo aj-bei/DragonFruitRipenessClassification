@@ -1,5 +1,5 @@
 # DragonFruitRipenessClassification
-Applying the MobileNetv3 Computer Vision Architecture to Classify the Ripeness of Images of Dragon Fruit. 
+Applying the MobileNetv3 Computer Vision Architecture to Classify the Ripeness of Images of Dragon Fruit for ITCS 3162. 
 
 To run the code, follow the steps below:
 
